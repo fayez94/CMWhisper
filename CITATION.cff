@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it using the following metadata."
+title: "CMWhisper: Automatic Speech Recognition for Code-Mixed Bangla-English Language"
+type: software
+authors:
+  - given-names: Mohammad Fayez
+    family-names: Ullah
+version: "0.1.0"
+repository-code: "https://github.com/fayez94/CMWhisper"
+keywords:
+  - automatic speech recognition
+  - Bangla-English
+  - code-mixed speech
+  - Whisper
+  - natural language processing
+  - machine learning
+  - low-resource languages
