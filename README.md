@@ -56,6 +56,26 @@ The reported inference times are observational measurements rather than controll
 - [Model Selection](results/final_model_selection.csv)
 - [Training Configuration](configs/original_medium_training_parameters_2024.csv)
 
+## Engineering Journey
+
+CMWhisper evolved from undergraduate research in 2024 into
+a structured research and software engineering project in 2026.
+
+Major milestones include:
+
+- Original dataset development and Whisper fine-tuning.
+- Historical research and model checkpoint recovery.
+- Hugging Face dataset viewer troubleshooting.
+- Lossless dataset optimization with approximately 67% storage reduction.
+- Gradio application development and ZeroGPU deployment.
+- Comparative evaluation of three model checkpoints.
+- Text normalization and detailed error analysis.
+- Modular Python package development.
+- Automated testing and GitHub Actions CI.
+- Research documentation and reproducibility improvements.
+
+[Read the Complete Engineering Journey](docs/ENGINEERING_JOURNEY.md)
+
 ## Project Structure
 
 ```text
