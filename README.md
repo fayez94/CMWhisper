@@ -1,5 +1,8 @@
 # CMWhisper
 
+[![CMWhisper CI](https://github.com/fayez94/CMWhisper/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/fayez94/CMWhisper/actions/workflows/ci.yml)
+
+
 **Automatic Speech Recognition for Code-Mixed Bangla-English Language**
 
 CMWhisper is a research-oriented automatic speech recognition (ASR) system designed to transcribe speech containing both Bangla and English using fine-tuned Whisper models.
@@ -30,6 +33,29 @@ The 2026 evaluation used 100 recovered evaluation samples. Normalized results we
 
 The reported inference times are observational measurements rather than controlled hardware benchmarks.
 
+## Research Visualizations
+
+### Word Error Rate (WER)
+
+![WER Comparison](figures/comprehensive_wer_comparison.png)
+
+### Character Error Rate (CER)
+
+![CER Comparison](figures/comprehensive_cer_comparison.png)
+
+### Historical Training Progress
+
+![Historical WER](figures/original_medium_wer_history_2024.png)
+
+## Research Documentation
+
+- [Reproducibility Guide](docs/REPRODUCIBILITY.md)
+- [Experimental Documentation](docs/EXPERIMENTS.md)
+- [Final Experimental Summary](results/final_experimental_summary.csv)
+- [Checkpoint Comparison](results/comprehensive_checkpoint_comparison.csv)
+- [Model Selection](results/final_model_selection.csv)
+- [Training Configuration](configs/original_medium_training_parameters_2024.csv)
+
 ## Project Structure
 
 ```text
@@ -37,6 +63,10 @@ CMWhisper/
 ├── .github/
 │   └── workflows/
 ├── app/
+├── configs/
+├── docs/
+├── figures/
+├── results/
 ├── evaluation/
 ├── scripts/
 ├── src/
