@@ -1,0 +1,4 @@
+﻿Model,Samples,Raw WER (%),Raw CER (%),Normalized WER (%),Normalized CER (%),Average Inference Time (s),Relative WER Reduction (%),Relative CER Reduction (%)
+Small,100,43.19,17.11,24.77,11.31,2.38,42.65,33.9
+Medium 7500,100,43.12,16.31,25.62,10.53,4.55,40.58,35.44
+Medium 4000,100,44.2,16.66,26.26,10.73,4.56,40.59,35.59

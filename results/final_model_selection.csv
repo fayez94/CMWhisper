@@ -1,0 +1,5 @@
+Criterion,Selected Model,Result
+Lowest WER,Small,24.77%
+Lowest CER,Medium 7500,10.53%
+Lowest Recorded Latency,Small,2.38 seconds
+Recommended Deployment Model,Small,WER and latency trade-off
