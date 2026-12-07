@@ -1,6 +1,6 @@
 import numpy as np
-import soundfile as sf
 import pytest
+import soundfile as sf
 
 from cmwhisper.preprocessing import load_audio
 
