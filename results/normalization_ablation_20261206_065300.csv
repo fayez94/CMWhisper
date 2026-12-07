@@ -1,0 +1,7 @@
+﻿Experiment,WER (%),CER (%)
+Raw Baseline,43.19,17.11
+Unicode Only,36.75,14.16
+Case Only,42.62,17.02
+Punctuation Only,34.82,15.41
+Whitespace Only,43.19,16.42
+Full Normalization,26.63,11.52

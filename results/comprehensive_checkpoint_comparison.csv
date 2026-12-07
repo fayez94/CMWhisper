@@ -1,0 +1,10 @@
+Evaluation,WER (%),CER (%),Model
+Raw Baseline,43.19,17.11,Small
+Normalization V1,26.63,11.52,Small
+Normalization V2,24.77,11.31,Small
+Raw Baseline,43.12,16.31,Medium 7500
+Normalization V1,27.06,10.69,Medium 7500
+Normalization V2,25.62,10.53,Medium 7500
+Raw Baseline,44.2,16.66,Medium 4000
+Normalization V1,27.78,10.9,Medium 4000
+Normalization V2,26.26,10.73,Medium 4000

@@ -1,0 +1,7 @@
+{
+    "python": "3.13.18 (main, Oct 26 2026, 15:28:15) [GCC 13.3.0]",
+    "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+    "pytorch": "2.14.1+cpu",
+    "cuda_available": false,
+    "cuda_version": null
+}

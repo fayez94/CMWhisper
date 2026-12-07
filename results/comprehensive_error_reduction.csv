@@ -1,0 +1,4 @@
+Model,Relative WER Reduction (%),Relative CER Reduction (%)
+Small,42.65,33.9
+Medium 7500,40.58,35.44
+Medium 4000,40.59,35.59
