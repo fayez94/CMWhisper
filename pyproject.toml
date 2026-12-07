@@ -9,8 +9,19 @@ description = "Bangla-English code-mixed automatic speech recognition"
 readme = "README.md"
 requires-python = ">=3.10"
 
+dependencies = [
+    "torch",
+    "transformers",
+    "accelerate",
+    "librosa",
+    "soundfile",
+    "numpy",
+    "jiwer",
+]
+
 [project.optional-dependencies]
-dev = ["pytest", "ruff"]
+app = ["gradio"]
+dev = ["pytest", "pytest-cov", "ruff"]
 
 [tool.setuptools.packages.find]
 where = ["src"]
