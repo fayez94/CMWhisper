@@ -5,7 +5,7 @@ type: software
 authors:
   - given-names: Mohammad Fayez
     family-names: Ullah
-version: "0.1.0"
+version: "0.2.0"
 repository-code: "https://github.com/fayez94/CMWhisper"
 keywords:
   - automatic speech recognition

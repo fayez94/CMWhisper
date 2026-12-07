@@ -1,5 +1,12 @@
+import tomllib
+from pathlib import Path
+
 from cmwhisper import __version__
 
 
 def test_package_version():
-    assert __version__ == "0.1.0"
+    root = Path(__file__).resolve().parents[1]
+    with (root / "pyproject.toml").open("rb") as file:
+        metadata = tomllib.load(file)
+
+    assert __version__ == metadata["project"]["version"]

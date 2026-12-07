@@ -4,6 +4,28 @@ All notable changes to CMWhisper will be documented in this file.
 
 ## [Unreleased]
 
+## [0.2.0] - Research and Engineering Release
+
+### Research and Engineering Milestones
+
+- Recovered historical model checkpoints and training records.
+- Optimized dataset storage using lossless FLAC compression.
+- Evaluated three Whisper checkpoints on 100 recovered samples.
+- Compared raw and normalized WER and CER.
+- Integrated experimental results and research visualizations.
+- Developed a modular Python package and Gradio application.
+- Documented cloud deployment and engineering challenges.
+- Added reproducibility and experimental documentation.
+- Enhanced README with research results and engineering history.
+
+### Known Limitations
+
+- Independent test-set validation remains pending.
+- Controlled hardware benchmarking remains pending.
+- Exact deployment checkpoint requires verification.
+- Complete numerical reproducibility remains pending.
+
+
 ### Added
 - Modular Python package architecture.
 - Configurable Whisper inference engine.
