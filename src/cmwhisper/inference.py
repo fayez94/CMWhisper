@@ -18,12 +18,8 @@ class ASREngine:
     def __init__(self, config: ModelConfig = DEFAULT_CONFIG):
         self.config = config
 
-        if torch.cuda.is_available():
-            self.device = "cuda"
-        elif torch.backends.mps.is_available():
-            self.device = "mps"
-        else:
-            self.device = "cpu"
+        # Use CUDA when available; otherwise use CPU for stability.
+        self.device = "cuda" if torch.cuda.is_available() else "cpu"
 
         self.dtype = torch.float16 if self.device == "cuda" else torch.float32
 
