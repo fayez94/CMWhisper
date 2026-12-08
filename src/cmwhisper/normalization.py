@@ -19,7 +19,6 @@ def normalize_text_v2(text):
     text = text.casefold()
     text = re.sub(r"[-‐-‒–—―]", " ", text)
     text = "".join(
-        char for char in text
-        if not unicodedata.category(char).startswith("P")
+        char for char in text if not unicodedata.category(char).startswith("P")
     )
     return re.sub(r"\s+", " ", text).strip()
