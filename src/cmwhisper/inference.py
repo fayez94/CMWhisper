@@ -9,6 +9,7 @@ from transformers import (
 )
 
 from cmwhisper.config import DEFAULT_CONFIG, ModelConfig
+from cmwhisper.normalization import normalize_text_v2
 from cmwhisper.preprocessing import load_audio
 
 
@@ -37,7 +38,7 @@ class ASREngine:
         self.model.eval()
 
     @torch.inference_mode()
-    def transcribe(self, audio_path: str | Path) -> str:
+    def transcribe(self, audio_path: str | Path, normalize: bool = False) -> str:
         """Convert an audio file into text."""
         audio = load_audio(
             audio_path,
@@ -56,8 +57,13 @@ class ASREngine:
             attention_mask=inputs.attention_mask.to(self.device),
         )
 
-        return self.processor.batch_decode(
+        transcription = self.processor.batch_decode(
             predicted_ids,
             skip_special_tokens=True,
             clean_up_tokenization_spaces=False,
         )[0]
+
+        if normalize:
+            return normalize_text_v2(transcription)
+
+        return transcription
